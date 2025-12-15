@@ -1,0 +1,38 @@
+[project]
+name = "async-job-service"
+version = "0.1.0"
+description = ""
+authors = [
+    { name = "Raphael da Silva", email = "raphael.h.silva@protonmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "pydantic-settings (>=2.12.0,<3.0.0)",
+    "aio-pika (>=9.5.8,<10.0.0)",
+    "email-validator (>=2.3.0,<3.0.0)",
+    "aiosmtplib (>=5.0.0,<6.0.0)",
+    "jinja2 (>=3.1.6,<4.0.0)",
+]
+
+[tool.poetry]
+packages = [{ include = "async_job_service", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = ["ruff (>=0.14.9,<0.15.0)"]
+
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+preview = true
+select = ['I', 'F', 'E', 'W', 'PL', 'PT', 'FAST']
+
+
+[tool.ruff.format]
+preview = true
+quote-style = 'single'

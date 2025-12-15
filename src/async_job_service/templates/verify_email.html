@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de Email</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f6f6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+        	display: flex;
+            flex-direction: column;
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #4CAF50;
+        }
+        p {
+            font-size: 16px;
+            color: #333333;
+        }
+        .code {
+            display: flex;
+            justify-self: center;
+    		align-self: center;
+            background-color: #f0f0f0;
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 18px;
+            letter-spacing: 2px;
+            margin: 20px 0;
+        }
+        .footer {
+            font-size: 12px;
+            color: #999999;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .button {
+            display: flex;
+            align-self: center;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Olá, {{name}}!</h1>
+        <p>Você solicitou a verificação da sua conta. Use o código abaixo para continuar:</p>
+        <div class="code">{{code}}</div>
+        <p>Se você não solicitou este código, ignore este email.</p>
+        <a href="{{link}}" class="button">Confirmar Email</a>
+        <div class="footer">
+            &copy; 2025 Async Job Service. Todos os direitos reservados.
+        </div>
+    </div>
+</body>
+</html>
