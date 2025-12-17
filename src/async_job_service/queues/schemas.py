@@ -7,8 +7,8 @@ class BaseEmailJob(BaseModel):
     type: str
     email: EmailStr
     name: str
-    subject: str
-    body: str
+    subject: str = ''
+    body: str = ''
     created_at: datetime = Field(
         default_factory=lambda: datetime.now(timezone.utc)
     )

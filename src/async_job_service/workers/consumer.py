@@ -36,10 +36,12 @@ async def handle_message(message: IncomingMessage):
             )
 
         await message.ack()
-    except ValidationError:
+    except ValidationError as e:
+        print(e)
         await message.reject(requeue=False)
 
-    except Exception:
+    except Exception as e:
+        print(e)
         await message.nack(requeue=False)
 
 
